@@ -2,6 +2,7 @@
 build/
 __pycache__/
 *.mp4
+!/the_middle_of_everything_720p.mp4
 # downloaded by get_assets.sh
 assets/
 # never commit credentials
