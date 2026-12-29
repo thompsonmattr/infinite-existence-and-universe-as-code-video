@@ -1,0 +1,11 @@
+# generated: renders, simulation data, audio, intermediate frames
+build/
+__pycache__/
+*.mp4
+# downloaded by get_assets.sh
+assets/
+# never commit credentials
+.env
+.env.*
+*.pem
+*.key

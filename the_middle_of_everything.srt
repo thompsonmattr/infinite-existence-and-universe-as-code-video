@@ -1,0 +1,360 @@
+1
+00:00:04,000 --> 00:00:06,738
+This is a human egg. A single cell.
+
+2
+00:00:07,389 --> 00:00:12,526
+It is a tenth of a millimeter wide.
+Everything you are began inside one.
+
+3
+00:00:13,377 --> 00:00:15,775
+It also sits at a strange address.
+
+4
+00:00:16,125 --> 00:00:19,319
+Take the smallest length that physics can
+describe.
+
+5
+00:00:19,469 --> 00:00:21,666
+Take the widest thing we can see.
+
+6
+00:00:21,916 --> 00:00:25,344
+Count the powers of ten between them, and
+stop halfway.
+
+7
+00:00:25,893 --> 00:00:27,155
+You land here.
+
+8
+00:00:33,005 --> 00:00:34,676
+First, go outward.
+
+9
+00:00:35,125 --> 00:00:37,615
+Ten million meters. A planet.
+
+10
+00:00:38,765 --> 00:00:41,012
+A billion meters. Its star.
+
+11
+00:00:42,661 --> 00:00:47,149
+At 10^21, hundreds of billions of stars
+turn together.
+
+12
+00:00:47,499 --> 00:00:52,402
+They move so slowly that our sun has been
+around only about twenty times.
+
+13
+00:00:53,253 --> 00:00:58,570
+Keep going, and whole galaxies become
+dust, strung along threads of dark matter.
+
+14
+00:00:58,820 --> 00:01:00,746
+This is the cosmic web.
+
+15
+00:01:02,195 --> 00:01:05,605
+And then, at 10^26, a wall of light.
+
+16
+00:01:06,055 --> 00:01:11,719
+It is not the edge of space. It is the
+edge of time: the oldest light there is,
+
+17
+00:01:11,719 --> 00:01:14,936
+still arriving after 13.8 billion years.
+
+18
+00:01:15,986 --> 00:01:17,544
+What is behind it?
+
+19
+00:01:17,694 --> 00:01:22,260
+We have measured the curve of space, and
+found it flat, to within a fraction of one
+
+20
+00:01:22,260 --> 00:01:23,050
+percent.
+
+21
+00:01:23,301 --> 00:01:26,887
+The simplest flat universe has no edge,
+and no end.
+
+22
+00:01:27,537 --> 00:01:32,811
+And if space never ends, there are only so
+many ways to arrange the matter in it.
+
+23
+00:01:32,811 --> 00:01:36,416
+Sooner or later, every arrangement comes
+up again.
+
+24
+00:01:36,766 --> 00:01:41,974
+The physicist Max Tegmark estimated how
+far you would travel to meet an exact copy
+
+25
+00:01:41,974 --> 00:01:43,086
+of yourself.
+
+26
+00:01:43,137 --> 00:01:47,099
+Ten, to the power of ten, to the power of
+twenty-nine, meters.
+
+27
+00:01:49,349 --> 00:01:51,928
+Now come back. And go the other way.
+
+28
+00:01:54,179 --> 00:01:56,777
+A billionth of a meter. DNA.
+
+29
+00:01:57,027 --> 00:02:01,506
+The instructions for building you, written
+in an alphabet of four letters.
+
+30
+00:02:01,656 --> 00:02:03,446
+Hold on to that thought.
+
+31
+00:02:04,596 --> 00:02:06,744
+Ten times smaller, an atom.
+
+32
+00:02:06,995 --> 00:02:11,653
+It has no surface. It is a cloud of places
+where an electron might be.
+
+33
+00:02:13,003 --> 00:02:18,699
+A hundred thousand times smaller again, a
+proton. Three quarks, inside a storm.
+
+34
+00:02:18,949 --> 00:02:22,259
+Nearly all of your weight is the energy of
+that storm.
+
+35
+00:02:23,509 --> 00:02:27,842
+Our best machines can see down to about
+10^-19.
+
+36
+00:02:28,193 --> 00:02:32,796
+Below that lie sixteen powers of ten that
+no one has ever looked at.
+
+37
+00:02:34,647 --> 00:02:36,870
+And at the bottom, the Planck length.
+
+38
+00:02:37,120 --> 00:02:41,905
+Try to measure anything smaller, and you
+would need so much energy, in so little
+
+39
+00:02:41,905 --> 00:02:45,126
+space, that it would collapse into a black
+hole.
+
+40
+00:02:45,776 --> 00:02:48,105
+Perhaps space is made of grains.
+
+41
+00:02:48,156 --> 00:02:50,123
+Perhaps it divides forever.
+
+42
+00:02:51,373 --> 00:02:54,412
+We don't know. But here is something we
+can prove.
+
+43
+00:02:54,861 --> 00:03:01,128
+In the 1870s, Georg Cantor showed that a
+line one inch long holds exactly as many
+
+44
+00:03:01,128 --> 00:03:03,954
+points as all of infinite space.
+
+45
+00:03:04,604 --> 00:03:07,302
+Every point out there has a partner in
+here.
+
+46
+00:03:07,853 --> 00:03:12,140
+The infinitely small and the infinitely
+large are the same size.
+
+47
+00:03:14,191 --> 00:03:16,605
+So what could possibly hold that much?
+
+48
+00:03:16,955 --> 00:03:19,625
+We know of one thing that can. Code.
+
+49
+00:03:20,474 --> 00:03:25,262
+This shape comes from a single line.
+Square a number, add another, repeat.
+
+50
+00:03:25,512 --> 00:03:30,037
+You can zoom into its edge forever, and it
+will never run out of detail.
+
+51
+00:03:31,287 --> 00:03:33,971
+A finite rule. An infinite world.
+
+52
+00:03:35,420 --> 00:03:41,397
+In 1970, John Conway invented a universe
+with only a few rules, for which squares
+
+53
+00:03:41,397 --> 00:03:43,813
+live, and which squares die.
+
+54
+00:03:44,063 --> 00:03:48,826
+Out of those rules came things that move,
+things that build, and even working
+
+55
+00:03:48,826 --> 00:03:49,794
+computers.
+
+56
+00:03:51,245 --> 00:03:54,193
+And physics keeps running into the same
+idea.
+
+57
+00:03:54,443 --> 00:04:00,091
+Rolf Landauer showed that erasing a single
+bit of information always gives off heat.
+
+58
+00:04:00,091 --> 00:04:02,055
+Information is physical.
+
+59
+00:04:03,104 --> 00:04:08,463
+Jacob Bekenstein and Stephen Hawking
+showed that a black hole holds
+information, and
+
+60
+00:04:08,463 --> 00:04:11,302
+that the amount depends on its surface.
+
+61
+00:04:11,651 --> 00:04:14,944
+About one bit, for every few Planck-sized
+tiles.
+
+62
+00:04:15,995 --> 00:04:21,148
+Take that seriously, and the depth all
+around you could be a projection of flat
+
+63
+00:04:21,148 --> 00:04:24,042
+data, on a distant surface. A hologram.
+
+64
+00:04:25,091 --> 00:04:30,127
+And in 2015, three physicists showed that
+in models like that, space is held
+
+65
+00:04:30,127 --> 00:04:35,559
+together by the same kind of math that
+protects data in a quantum computer.
+Error-
+
+66
+00:04:35,559 --> 00:04:36,970
+correcting code.
+
+67
+00:04:38,420 --> 00:04:40,784
+John Wheeler said it in three words.
+
+68
+00:04:41,134 --> 00:04:42,590
+It from bit.
+
+69
+00:04:44,139 --> 00:04:46,199
+Every particle is a value.
+
+70
+00:04:46,348 --> 00:04:48,300
+Every law is an instruction.
+
+71
+00:04:48,449 --> 00:04:51,373
+Every moment is the next step of the
+program.
+
+72
+00:04:53,423 --> 00:04:56,996
+Is the universe really code? No one has
+proved it.
+
+73
+00:04:57,545 --> 00:05:02,735
+No one has found the pixels. And some
+physicists argue that no program could
+ever be
+
+74
+00:05:02,735 --> 00:05:03,518
+enough.
+
+75
+00:05:04,767 --> 00:05:09,110
+But the rules do seem to be short. Short
+enough to print on a T-shirt.
+
+76
+00:05:09,360 --> 00:05:12,953
+And out of them came galaxies, and oceans,
+and this.
+
+77
+00:05:14,403 --> 00:05:18,253
+One cell, halfway between the smallest
+thing and the largest.
+
+78
+00:05:18,802 --> 00:05:21,346
+It read three billion letters of code,
+
+79
+00:05:22,096 --> 00:05:24,240
+and became someone who could ask.
